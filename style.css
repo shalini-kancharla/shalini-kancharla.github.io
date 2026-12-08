@@ -820,3 +820,32 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+/* CONTACT SECTION */
+
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f4f4f9;
+}
+
+#contact h2 {
+    color: #3b2b82;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+#contact p {
+    font-size: 18px;
+    margin: 15px;
+    color: #333;
+}
+
+#contact a {
+    color: #5145a5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
