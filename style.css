@@ -904,3 +904,15 @@ header {
     background-color: #FFFFFF;
     border-left: 5px solid #5145A5;
 }
+body {
+    background: #E6E6FA !important;
+}
+
+section {
+    background-color: #E6E6FA !important;
+}
+
+footer {
+    background-color: #292044 !important;
+    color: white !important;
+}
