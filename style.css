@@ -668,7 +668,19 @@ footer {
     color: #6B21A8;
     margin-bottom: 25px;
 }
+/* FOOTER */
 
+footer {
+    background-color: #292044;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 15px;
+}
+
+footer p {
+    margin: 8px;
+}
 #contact p {
     background: transparent;
     color: #333333;
