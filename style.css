@@ -861,3 +861,16 @@ footer p {
 #contact a:hover {
     text-decoration: underline;
 }
+/* FOOTER */
+
+footer {
+    background-color: #292044;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 15px;
+}
+
+footer p {
+    margin: 8px;
+}
