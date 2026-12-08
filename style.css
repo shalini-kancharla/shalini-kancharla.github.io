@@ -770,3 +770,53 @@ footer {
 .skill-card p {
     color: #555;
 }
+
+#projects {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#projects h2 {
+    color: #403080;
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.project-container {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    border-left: 5px solid #403080;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.project-card h3 {
+    color: #403080;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    line-height: 1.7;
+    color: #333;
+}
+
+@media (min-width: 768px) {
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
