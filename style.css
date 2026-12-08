@@ -874,3 +874,33 @@ footer {
 footer p {
     margin: 8px;
 }
+/* MAIN BACKGROUND */
+
+body {
+    background-color: #F3F0FF;
+    color: #292044;
+}
+
+/* SECTION BACKGROUND */
+
+#about,
+#skills,
+#education,
+#projects,
+#contact {
+    background-color: #F3F0FF;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #292044;
+    color: white;
+}
+
+/* PROJECT CARDS */
+
+.project-card {
+    background-color: #FFFFFF;
+    border-left: 5px solid #5145A5;
+}
